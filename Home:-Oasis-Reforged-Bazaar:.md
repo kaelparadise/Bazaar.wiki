@@ -3,7 +3,7 @@
 ## Maya Evergreens: 
 journey starts at port harbor township in downtown Metropolitan! 
 
-### ## Maya Evergreen & Savannah Steele
+### Maya Evergreen & Savannah Steele
 Wave Radio Show: Join us: 
 Social Media:
 [Reforged Island](https://www.youtube.com/@The_Oasis_Game)
