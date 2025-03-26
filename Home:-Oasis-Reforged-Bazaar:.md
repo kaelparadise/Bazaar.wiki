@@ -4,7 +4,10 @@
 journey starts at port harbor township in downtown Metropolitan! 
 
 ### Maya Evergreen & Savannah Steele
-Wave Radio Show: Join us: 
+
+Wave Radio Show:
+Join us: 
 Social Media:
+
 [Reforged Island](https://www.youtube.com/@The_Oasis_Game)
 [Hidden Cover Bazaar:](https://discord.com/servers/realms-hidden-cove-studios-1235291158289059881)
