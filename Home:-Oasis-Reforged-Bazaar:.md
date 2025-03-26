@@ -9,5 +9,5 @@ Wave Radio Show:
 Join us: 
 Social Media:
 
-[Reforged Island](https://www.youtube.com/@The_Oasis_Game)
+[Reforged Island](https://www.youtube.com/@The_Oasis_Game)</li>
 [Hidden Cover Bazaar:](https://discord.com/servers/realms-hidden-cove-studios-1235291158289059881)
