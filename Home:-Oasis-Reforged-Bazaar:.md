@@ -8,6 +8,7 @@ journey starts at port harbor township in downtown Metropolitan!
 Wave Radio Show:
 Join us: 
 Social Media:
-
-<li>[Reforged Island](https://www.youtube.com/@The_Oasis_Game)</li>
-[Hidden Cover Bazaar:](https://discord.com/servers/realms-hidden-cove-studios-1235291158289059881)
+Paradise Found:
+[Reforged Island](https://www.youtube.com/@The_Oasis_Game)
+Hidden Cove: Bazaar:
+[Hidden Cove Bazaar:](https://discord.com/servers/realms-hidden-cove-studios-1235291158289059881)
